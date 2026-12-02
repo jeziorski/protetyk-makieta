@@ -256,7 +256,14 @@ strong {font-weight:650}
 .wpis-table thead th {font-size:.98rem}
 
 /* Opinie */
-.reviews {display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(1rem,2vw,1.6rem)}
+.rating {display:flex; align-items:baseline; gap:.9rem; margin-bottom:1.6rem}
+.rating strong {font-family:var(--title); font-size:clamp(2.6rem,5vw,3.6rem); line-height:1; letter-spacing:-.03em}
+.rating span {color:var(--muted); font-size:1.12rem}
+.reviews {display:grid; grid-template-columns:1.25fr 1.5fr 1fr; gap:clamp(1rem,2vw,1.6rem); align-items:start}
+.review {display:grid; gap:1.1rem; padding:clamp(1.3rem,2.4vw,2rem); border-radius:var(--r); background:var(--white)}
+.review blockquote {margin:0; font-size:1.15rem; line-height:1.6}
+.review figcaption {color:var(--muted); font-size:1rem; font-weight:600}
+.band-grid .check-list {margin-top:1.6rem}
 
 /* FAQ */
 .faq {display:grid; gap:.5rem}
@@ -479,7 +486,8 @@ strong {font-weight:650}
   .inline-cta {grid-template-columns:minmax(0,1fr); padding:1.2rem}
   .inline-cta .btn {padding-inline:.8rem}
   .split-head {grid-template-columns:1fr}
-  .tiles, .team, .reviews, .posts, .related, .cards, .cards.two {grid-template-columns:1fr 1fr}
+  .tiles, .team, .posts, .related, .cards, .cards.two {grid-template-columns:1fr 1fr}
+  .reviews {grid-template-columns:1fr}
   .cen {grid-template-columns:minmax(0,1fr)}
   .cen-side {position:static}
   .cen-help {display:none}
